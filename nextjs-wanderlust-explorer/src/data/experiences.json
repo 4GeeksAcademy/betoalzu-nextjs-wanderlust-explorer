@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "exp-001",
+    "title": "Ruta de vela en Bangkok",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Bangkok, Thailand de manera unica.",
+    "category": "Adventure",
+    "destination": "Bangkok, Thailand",
+    "price": 45,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-1/800/500"
+  },
+  {
+    "id": "exp-002",
+    "title": "Noche de folclore en Split",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Split, Croatia de manera unica.",
+    "category": "Culture",
+    "destination": "Split, Croatia",
+    "price": 58,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-2/800/500"
+  },
+  {
+    "id": "exp-003",
+    "title": "Mercados y sabores en Kyoto",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Kyoto, Japan de manera unica.",
+    "category": "Food",
+    "destination": "Kyoto, Japan",
+    "price": 71,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-3/800/500"
+  },
+  {
+    "id": "exp-004",
+    "title": "Mindfulness en la costa en Lisbon",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Lisbon, Portugal de manera unica.",
+    "category": "Wellness",
+    "destination": "Lisbon, Portugal",
+    "price": 84,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-4/800/500"
+  },
+  {
+    "id": "exp-005",
+    "title": "Exploracion de volcanes en Marrakech",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Marrakech, Morocco de manera unica.",
+    "category": "Nature",
+    "destination": "Marrakech, Morocco",
+    "price": 97,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-5/800/500"
+  },
+  {
+    "id": "exp-006",
+    "title": "Ruta de vela en Cusco",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Cusco, Peru de manera unica.",
+    "category": "Adventure",
+    "destination": "Cusco, Peru",
+    "price": 110,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-6/800/500"
+  },
+  {
+    "id": "exp-007",
+    "title": "Noche de folclore en Reykjavik",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Reykjavik, Iceland de manera unica.",
+    "category": "Culture",
+    "destination": "Reykjavik, Iceland",
+    "price": 123,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-7/800/500"
+  },
+  {
+    "id": "exp-008",
+    "title": "Mercados y sabores en Cape Town",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Cape Town, South Africa de manera unica.",
+    "category": "Food",
+    "destination": "Cape Town, South Africa",
+    "price": 136,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-8/800/500"
+  },
+  {
+    "id": "exp-009",
+    "title": "Mindfulness en la costa en Vancouver",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Vancouver, Canada de manera unica.",
+    "category": "Wellness",
+    "destination": "Vancouver, Canada",
+    "price": 149,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-9/800/500"
+  },
+  {
+    "id": "exp-010",
+    "title": "Exploracion de volcanes en Queenstown",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Queenstown, New Zealand de manera unica.",
+    "category": "Nature",
+    "destination": "Queenstown, New Zealand",
+    "price": 162,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-10/800/500"
+  },
+  {
+    "id": "exp-011",
+    "title": "Ruta de vela en Hanoi",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Hanoi, Vietnam de manera unica.",
+    "category": "Adventure",
+    "destination": "Hanoi, Vietnam",
+    "price": 175,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-11/800/500"
+  },
+  {
+    "id": "exp-012",
+    "title": "Noche de folclore en Seville",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Seville, Spain de manera unica.",
+    "category": "Culture",
+    "destination": "Seville, Spain",
+    "price": 188,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-12/800/500"
+  },
+  {
+    "id": "exp-013",
+    "title": "Mercados y sabores en Naples",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Naples, Italy de manera unica.",
+    "category": "Food",
+    "destination": "Naples, Italy",
+    "price": 201,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-13/800/500"
+  },
+  {
+    "id": "exp-014",
+    "title": "Mindfulness en la costa en Bali",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Bali, Indonesia de manera unica.",
+    "category": "Wellness",
+    "destination": "Bali, Indonesia",
+    "price": 214,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-14/800/500"
+  },
+  {
+    "id": "exp-015",
+    "title": "Exploracion de volcanes en Medellin",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Medellin, Colombia de manera unica.",
+    "category": "Nature",
+    "destination": "Medellin, Colombia",
+    "price": 227,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-15/800/500"
+  },
+  {
+    "id": "exp-016",
+    "title": "Ruta de vela en Oaxaca",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Oaxaca, Mexico de manera unica.",
+    "category": "Adventure",
+    "destination": "Oaxaca, Mexico",
+    "price": 240,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-16/800/500"
+  },
+  {
+    "id": "exp-017",
+    "title": "Noche de folclore en Dubrovnik",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Dubrovnik, Croatia de manera unica.",
+    "category": "Culture",
+    "destination": "Dubrovnik, Croatia",
+    "price": 253,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-17/800/500"
+  },
+  {
+    "id": "exp-018",
+    "title": "Mercados y sabores en Istanbul",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Istanbul, Turkey de manera unica.",
+    "category": "Food",
+    "destination": "Istanbul, Turkey",
+    "price": 56,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-18/800/500"
+  },
+  {
+    "id": "exp-019",
+    "title": "Mindfulness en la costa en Athens",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Athens, Greece de manera unica.",
+    "category": "Wellness",
+    "destination": "Athens, Greece",
+    "price": 69,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-19/800/500"
+  },
+  {
+    "id": "exp-020",
+    "title": "Exploracion de volcanes en Prague",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Prague, Czechia de manera unica.",
+    "category": "Nature",
+    "destination": "Prague, Czechia",
+    "price": 82,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-20/800/500"
+  },
+  {
+    "id": "exp-021",
+    "title": "Ruta de vela en Bangkok",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Bangkok, Thailand de manera unica.",
+    "category": "Adventure",
+    "destination": "Bangkok, Thailand",
+    "price": 95,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-21/800/500"
+  },
+  {
+    "id": "exp-022",
+    "title": "Noche de folclore en Split",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Split, Croatia de manera unica.",
+    "category": "Culture",
+    "destination": "Split, Croatia",
+    "price": 108,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-22/800/500"
+  },
+  {
+    "id": "exp-023",
+    "title": "Mercados y sabores en Kyoto",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Kyoto, Japan de manera unica.",
+    "category": "Food",
+    "destination": "Kyoto, Japan",
+    "price": 121,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-23/800/500"
+  },
+  {
+    "id": "exp-024",
+    "title": "Mindfulness en la costa en Lisbon",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Lisbon, Portugal de manera unica.",
+    "category": "Wellness",
+    "destination": "Lisbon, Portugal",
+    "price": 134,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-24/800/500"
+  },
+  {
+    "id": "exp-025",
+    "title": "Exploracion de volcanes en Marrakech",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Marrakech, Morocco de manera unica.",
+    "category": "Nature",
+    "destination": "Marrakech, Morocco",
+    "price": 147,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-25/800/500"
+  },
+  {
+    "id": "exp-026",
+    "title": "Ruta de vela en Cusco",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Cusco, Peru de manera unica.",
+    "category": "Adventure",
+    "destination": "Cusco, Peru",
+    "price": 160,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-26/800/500"
+  },
+  {
+    "id": "exp-027",
+    "title": "Noche de folclore en Reykjavik",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Reykjavik, Iceland de manera unica.",
+    "category": "Culture",
+    "destination": "Reykjavik, Iceland",
+    "price": 173,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-27/800/500"
+  },
+  {
+    "id": "exp-028",
+    "title": "Mercados y sabores en Cape Town",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Cape Town, South Africa de manera unica.",
+    "category": "Food",
+    "destination": "Cape Town, South Africa",
+    "price": 186,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-28/800/500"
+  },
+  {
+    "id": "exp-029",
+    "title": "Mindfulness en la costa en Vancouver",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Vancouver, Canada de manera unica.",
+    "category": "Wellness",
+    "destination": "Vancouver, Canada",
+    "price": 199,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-29/800/500"
+  },
+  {
+    "id": "exp-030",
+    "title": "Exploracion de volcanes en Queenstown",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Queenstown, New Zealand de manera unica.",
+    "category": "Nature",
+    "destination": "Queenstown, New Zealand",
+    "price": 212,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-30/800/500"
+  },
+  {
+    "id": "exp-031",
+    "title": "Ruta de vela en Hanoi",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Hanoi, Vietnam de manera unica.",
+    "category": "Adventure",
+    "destination": "Hanoi, Vietnam",
+    "price": 225,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-31/800/500"
+  },
+  {
+    "id": "exp-032",
+    "title": "Noche de folclore en Seville",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Seville, Spain de manera unica.",
+    "category": "Culture",
+    "destination": "Seville, Spain",
+    "price": 238,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-32/800/500"
+  },
+  {
+    "id": "exp-033",
+    "title": "Mercados y sabores en Naples",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Naples, Italy de manera unica.",
+    "category": "Food",
+    "destination": "Naples, Italy",
+    "price": 251,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-33/800/500"
+  },
+  {
+    "id": "exp-034",
+    "title": "Mindfulness en la costa en Bali",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Bali, Indonesia de manera unica.",
+    "category": "Wellness",
+    "destination": "Bali, Indonesia",
+    "price": 54,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-34/800/500"
+  },
+  {
+    "id": "exp-035",
+    "title": "Exploracion de volcanes en Medellin",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Medellin, Colombia de manera unica.",
+    "category": "Nature",
+    "destination": "Medellin, Colombia",
+    "price": 67,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-35/800/500"
+  },
+  {
+    "id": "exp-036",
+    "title": "Ruta de vela en Oaxaca",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Oaxaca, Mexico de manera unica.",
+    "category": "Adventure",
+    "destination": "Oaxaca, Mexico",
+    "price": 80,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-36/800/500"
+  },
+  {
+    "id": "exp-037",
+    "title": "Noche de folclore en Dubrovnik",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Dubrovnik, Croatia de manera unica.",
+    "category": "Culture",
+    "destination": "Dubrovnik, Croatia",
+    "price": 93,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-37/800/500"
+  },
+  {
+    "id": "exp-038",
+    "title": "Mercados y sabores en Istanbul",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Istanbul, Turkey de manera unica.",
+    "category": "Food",
+    "destination": "Istanbul, Turkey",
+    "price": 106,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-38/800/500"
+  },
+  {
+    "id": "exp-039",
+    "title": "Mindfulness en la costa en Athens",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Athens, Greece de manera unica.",
+    "category": "Wellness",
+    "destination": "Athens, Greece",
+    "price": 119,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-39/800/500"
+  },
+  {
+    "id": "exp-040",
+    "title": "Exploracion de volcanes en Prague",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Prague, Czechia de manera unica.",
+    "category": "Nature",
+    "destination": "Prague, Czechia",
+    "price": 132,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-40/800/500"
+  },
+  {
+    "id": "exp-041",
+    "title": "Ruta de vela en Bangkok",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Bangkok, Thailand de manera unica.",
+    "category": "Adventure",
+    "destination": "Bangkok, Thailand",
+    "price": 145,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-41/800/500"
+  },
+  {
+    "id": "exp-042",
+    "title": "Noche de folclore en Split",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Split, Croatia de manera unica.",
+    "category": "Culture",
+    "destination": "Split, Croatia",
+    "price": 158,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-42/800/500"
+  },
+  {
+    "id": "exp-043",
+    "title": "Mercados y sabores en Kyoto",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Kyoto, Japan de manera unica.",
+    "category": "Food",
+    "destination": "Kyoto, Japan",
+    "price": 171,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-43/800/500"
+  },
+  {
+    "id": "exp-044",
+    "title": "Mindfulness en la costa en Lisbon",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Lisbon, Portugal de manera unica.",
+    "category": "Wellness",
+    "destination": "Lisbon, Portugal",
+    "price": 184,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-44/800/500"
+  },
+  {
+    "id": "exp-045",
+    "title": "Exploracion de volcanes en Marrakech",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Marrakech, Morocco de manera unica.",
+    "category": "Nature",
+    "destination": "Marrakech, Morocco",
+    "price": 197,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-45/800/500"
+  },
+  {
+    "id": "exp-046",
+    "title": "Ruta de vela en Cusco",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Cusco, Peru de manera unica.",
+    "category": "Adventure",
+    "destination": "Cusco, Peru",
+    "price": 210,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-46/800/500"
+  },
+  {
+    "id": "exp-047",
+    "title": "Noche de folclore en Reykjavik",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Reykjavik, Iceland de manera unica.",
+    "category": "Culture",
+    "destination": "Reykjavik, Iceland",
+    "price": 223,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-47/800/500"
+  },
+  {
+    "id": "exp-048",
+    "title": "Mercados y sabores en Cape Town",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Cape Town, South Africa de manera unica.",
+    "category": "Food",
+    "destination": "Cape Town, South Africa",
+    "price": 236,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-48/800/500"
+  },
+  {
+    "id": "exp-049",
+    "title": "Mindfulness en la costa en Vancouver",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Vancouver, Canada de manera unica.",
+    "category": "Wellness",
+    "destination": "Vancouver, Canada",
+    "price": 249,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-49/800/500"
+  },
+  {
+    "id": "exp-050",
+    "title": "Exploracion de volcanes en Queenstown",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Queenstown, New Zealand de manera unica.",
+    "category": "Nature",
+    "destination": "Queenstown, New Zealand",
+    "price": 52,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-50/800/500"
+  },
+  {
+    "id": "exp-051",
+    "title": "Ruta de vela en Hanoi",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Hanoi, Vietnam de manera unica.",
+    "category": "Adventure",
+    "destination": "Hanoi, Vietnam",
+    "price": 65,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-51/800/500"
+  },
+  {
+    "id": "exp-052",
+    "title": "Noche de folclore en Seville",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Seville, Spain de manera unica.",
+    "category": "Culture",
+    "destination": "Seville, Spain",
+    "price": 78,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-52/800/500"
+  },
+  {
+    "id": "exp-053",
+    "title": "Mercados y sabores en Naples",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Naples, Italy de manera unica.",
+    "category": "Food",
+    "destination": "Naples, Italy",
+    "price": 91,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-53/800/500"
+  },
+  {
+    "id": "exp-054",
+    "title": "Mindfulness en la costa en Bali",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Bali, Indonesia de manera unica.",
+    "category": "Wellness",
+    "destination": "Bali, Indonesia",
+    "price": 104,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-54/800/500"
+  },
+  {
+    "id": "exp-055",
+    "title": "Exploracion de volcanes en Medellin",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Medellin, Colombia de manera unica.",
+    "category": "Nature",
+    "destination": "Medellin, Colombia",
+    "price": 117,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-55/800/500"
+  },
+  {
+    "id": "exp-056",
+    "title": "Ruta de vela en Oaxaca",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Oaxaca, Mexico de manera unica.",
+    "category": "Adventure",
+    "destination": "Oaxaca, Mexico",
+    "price": 130,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-56/800/500"
+  },
+  {
+    "id": "exp-057",
+    "title": "Noche de folclore en Dubrovnik",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Dubrovnik, Croatia de manera unica.",
+    "category": "Culture",
+    "destination": "Dubrovnik, Croatia",
+    "price": 143,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-57/800/500"
+  },
+  {
+    "id": "exp-058",
+    "title": "Mercados y sabores en Istanbul",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Istanbul, Turkey de manera unica.",
+    "category": "Food",
+    "destination": "Istanbul, Turkey",
+    "price": 156,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-58/800/500"
+  },
+  {
+    "id": "exp-059",
+    "title": "Mindfulness en la costa en Athens",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Athens, Greece de manera unica.",
+    "category": "Wellness",
+    "destination": "Athens, Greece",
+    "price": 169,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-59/800/500"
+  },
+  {
+    "id": "exp-060",
+    "title": "Exploracion de volcanes en Prague",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Prague, Czechia de manera unica.",
+    "category": "Nature",
+    "destination": "Prague, Czechia",
+    "price": 182,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-60/800/500"
+  },
+  {
+    "id": "exp-061",
+    "title": "Ruta de vela en Bangkok",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Bangkok, Thailand de manera unica.",
+    "category": "Adventure",
+    "destination": "Bangkok, Thailand",
+    "price": 195,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-61/800/500"
+  },
+  {
+    "id": "exp-062",
+    "title": "Noche de folclore en Split",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Split, Croatia de manera unica.",
+    "category": "Culture",
+    "destination": "Split, Croatia",
+    "price": 208,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-62/800/500"
+  },
+  {
+    "id": "exp-063",
+    "title": "Mercados y sabores en Kyoto",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Kyoto, Japan de manera unica.",
+    "category": "Food",
+    "destination": "Kyoto, Japan",
+    "price": 221,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-63/800/500"
+  },
+  {
+    "id": "exp-064",
+    "title": "Mindfulness en la costa en Lisbon",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Lisbon, Portugal de manera unica.",
+    "category": "Wellness",
+    "destination": "Lisbon, Portugal",
+    "price": 234,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-64/800/500"
+  },
+  {
+    "id": "exp-065",
+    "title": "Exploracion de volcanes en Marrakech",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Marrakech, Morocco de manera unica.",
+    "category": "Nature",
+    "destination": "Marrakech, Morocco",
+    "price": 247,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-65/800/500"
+  },
+  {
+    "id": "exp-066",
+    "title": "Ruta de vela en Cusco",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Cusco, Peru de manera unica.",
+    "category": "Adventure",
+    "destination": "Cusco, Peru",
+    "price": 50,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-66/800/500"
+  },
+  {
+    "id": "exp-067",
+    "title": "Noche de folclore en Reykjavik",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Reykjavik, Iceland de manera unica.",
+    "category": "Culture",
+    "destination": "Reykjavik, Iceland",
+    "price": 63,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-67/800/500"
+  },
+  {
+    "id": "exp-068",
+    "title": "Mercados y sabores en Cape Town",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Cape Town, South Africa de manera unica.",
+    "category": "Food",
+    "destination": "Cape Town, South Africa",
+    "price": 76,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-68/800/500"
+  },
+  {
+    "id": "exp-069",
+    "title": "Mindfulness en la costa en Vancouver",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Vancouver, Canada de manera unica.",
+    "category": "Wellness",
+    "destination": "Vancouver, Canada",
+    "price": 89,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-69/800/500"
+  },
+  {
+    "id": "exp-070",
+    "title": "Exploracion de volcanes en Queenstown",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Queenstown, New Zealand de manera unica.",
+    "category": "Nature",
+    "destination": "Queenstown, New Zealand",
+    "price": 102,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-70/800/500"
+  },
+  {
+    "id": "exp-071",
+    "title": "Ruta de vela en Hanoi",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Hanoi, Vietnam de manera unica.",
+    "category": "Adventure",
+    "destination": "Hanoi, Vietnam",
+    "price": 115,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-71/800/500"
+  },
+  {
+    "id": "exp-072",
+    "title": "Noche de folclore en Seville",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Seville, Spain de manera unica.",
+    "category": "Culture",
+    "destination": "Seville, Spain",
+    "price": 128,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-72/800/500"
+  },
+  {
+    "id": "exp-073",
+    "title": "Mercados y sabores en Naples",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Naples, Italy de manera unica.",
+    "category": "Food",
+    "destination": "Naples, Italy",
+    "price": 141,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-73/800/500"
+  },
+  {
+    "id": "exp-074",
+    "title": "Mindfulness en la costa en Bali",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Bali, Indonesia de manera unica.",
+    "category": "Wellness",
+    "destination": "Bali, Indonesia",
+    "price": 154,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-74/800/500"
+  },
+  {
+    "id": "exp-075",
+    "title": "Exploracion de volcanes en Medellin",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Medellin, Colombia de manera unica.",
+    "category": "Nature",
+    "destination": "Medellin, Colombia",
+    "price": 167,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-75/800/500"
+  },
+  {
+    "id": "exp-076",
+    "title": "Ruta de vela en Oaxaca",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Oaxaca, Mexico de manera unica.",
+    "category": "Adventure",
+    "destination": "Oaxaca, Mexico",
+    "price": 180,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-76/800/500"
+  },
+  {
+    "id": "exp-077",
+    "title": "Noche de folclore en Dubrovnik",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Dubrovnik, Croatia de manera unica.",
+    "category": "Culture",
+    "destination": "Dubrovnik, Croatia",
+    "price": 193,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-77/800/500"
+  },
+  {
+    "id": "exp-078",
+    "title": "Mercados y sabores en Istanbul",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Istanbul, Turkey de manera unica.",
+    "category": "Food",
+    "destination": "Istanbul, Turkey",
+    "price": 206,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-78/800/500"
+  },
+  {
+    "id": "exp-079",
+    "title": "Mindfulness en la costa en Athens",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Athens, Greece de manera unica.",
+    "category": "Wellness",
+    "destination": "Athens, Greece",
+    "price": 219,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-79/800/500"
+  },
+  {
+    "id": "exp-080",
+    "title": "Exploracion de volcanes en Prague",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Prague, Czechia de manera unica.",
+    "category": "Nature",
+    "destination": "Prague, Czechia",
+    "price": 232,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-80/800/500"
+  },
+  {
+    "id": "exp-081",
+    "title": "Ruta de vela en Bangkok",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Bangkok, Thailand de manera unica.",
+    "category": "Adventure",
+    "destination": "Bangkok, Thailand",
+    "price": 245,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-81/800/500"
+  },
+  {
+    "id": "exp-082",
+    "title": "Noche de folclore en Split",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Split, Croatia de manera unica.",
+    "category": "Culture",
+    "destination": "Split, Croatia",
+    "price": 48,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-82/800/500"
+  },
+  {
+    "id": "exp-083",
+    "title": "Mercados y sabores en Kyoto",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Kyoto, Japan de manera unica.",
+    "category": "Food",
+    "destination": "Kyoto, Japan",
+    "price": 61,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-83/800/500"
+  },
+  {
+    "id": "exp-084",
+    "title": "Mindfulness en la costa en Lisbon",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Lisbon, Portugal de manera unica.",
+    "category": "Wellness",
+    "destination": "Lisbon, Portugal",
+    "price": 74,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-84/800/500"
+  },
+  {
+    "id": "exp-085",
+    "title": "Exploracion de volcanes en Marrakech",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Marrakech, Morocco de manera unica.",
+    "category": "Nature",
+    "destination": "Marrakech, Morocco",
+    "price": 87,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-85/800/500"
+  },
+  {
+    "id": "exp-086",
+    "title": "Ruta de vela en Cusco",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Cusco, Peru de manera unica.",
+    "category": "Adventure",
+    "destination": "Cusco, Peru",
+    "price": 100,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-86/800/500"
+  },
+  {
+    "id": "exp-087",
+    "title": "Noche de folclore en Reykjavik",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Reykjavik, Iceland de manera unica.",
+    "category": "Culture",
+    "destination": "Reykjavik, Iceland",
+    "price": 113,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-87/800/500"
+  },
+  {
+    "id": "exp-088",
+    "title": "Mercados y sabores en Cape Town",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Cape Town, South Africa de manera unica.",
+    "category": "Food",
+    "destination": "Cape Town, South Africa",
+    "price": 126,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-88/800/500"
+  },
+  {
+    "id": "exp-089",
+    "title": "Mindfulness en la costa en Vancouver",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Vancouver, Canada de manera unica.",
+    "category": "Wellness",
+    "destination": "Vancouver, Canada",
+    "price": 139,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-89/800/500"
+  },
+  {
+    "id": "exp-090",
+    "title": "Exploracion de volcanes en Queenstown",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Queenstown, New Zealand de manera unica.",
+    "category": "Nature",
+    "destination": "Queenstown, New Zealand",
+    "price": 152,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-90/800/500"
+  },
+  {
+    "id": "exp-091",
+    "title": "Ruta de vela en Hanoi",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Hanoi, Vietnam de manera unica.",
+    "category": "Adventure",
+    "destination": "Hanoi, Vietnam",
+    "price": 165,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-91/800/500"
+  },
+  {
+    "id": "exp-092",
+    "title": "Noche de folclore en Seville",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Seville, Spain de manera unica.",
+    "category": "Culture",
+    "destination": "Seville, Spain",
+    "price": 178,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-92/800/500"
+  },
+  {
+    "id": "exp-093",
+    "title": "Mercados y sabores en Naples",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Naples, Italy de manera unica.",
+    "category": "Food",
+    "destination": "Naples, Italy",
+    "price": 191,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-93/800/500"
+  },
+  {
+    "id": "exp-094",
+    "title": "Mindfulness en la costa en Bali",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Bali, Indonesia de manera unica.",
+    "category": "Wellness",
+    "destination": "Bali, Indonesia",
+    "price": 204,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-94/800/500"
+  },
+  {
+    "id": "exp-095",
+    "title": "Exploracion de volcanes en Medellin",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Medellin, Colombia de manera unica.",
+    "category": "Nature",
+    "destination": "Medellin, Colombia",
+    "price": 217,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-95/800/500"
+  },
+  {
+    "id": "exp-096",
+    "title": "Ruta de vela en Oaxaca",
+    "description": "Experiencia adventure con guias locales certificados y grupos reducidos. Incluye actividades curadas para descubrir Oaxaca, Mexico de manera unica.",
+    "category": "Adventure",
+    "destination": "Oaxaca, Mexico",
+    "price": 230,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-96/800/500"
+  },
+  {
+    "id": "exp-097",
+    "title": "Noche de folclore en Dubrovnik",
+    "description": "Experiencia culture incluyendo transporte, snacks y recomendaciones insider. Incluye actividades curadas para descubrir Dubrovnik, Croatia de manera unica.",
+    "category": "Culture",
+    "destination": "Dubrovnik, Croatia",
+    "price": 243,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-97/800/500"
+  },
+  {
+    "id": "exp-098",
+    "title": "Mercados y sabores en Istanbul",
+    "description": "Experiencia food ideal para viajeros curiosos que buscan experiencias autenticas. Incluye actividades curadas para descubrir Istanbul, Turkey de manera unica.",
+    "category": "Food",
+    "destination": "Istanbul, Turkey",
+    "price": 46,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-98/800/500"
+  },
+  {
+    "id": "exp-099",
+    "title": "Mindfulness en la costa en Athens",
+    "description": "Experiencia wellness con enfoque sostenible y apoyo a negocios de la comunidad. Incluye actividades curadas para descubrir Athens, Greece de manera unica.",
+    "category": "Wellness",
+    "destination": "Athens, Greece",
+    "price": 59,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-99/800/500"
+  },
+  {
+    "id": "exp-100",
+    "title": "Exploracion de volcanes en Prague",
+    "description": "Experiencia nature pensado para combinar descubrimiento, seguridad y comodidad. Incluye actividades curadas para descubrir Prague, Czechia de manera unica.",
+    "category": "Nature",
+    "destination": "Prague, Czechia",
+    "price": 72,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/wanderlust-100/800/500"
+  }
+]
